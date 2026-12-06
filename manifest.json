@@ -1,6 +1,6 @@
 {
   "id": "/stock-management/",
-  "name": "Bakery Stock Check",
+  "name": "Mee Ngar Stock Check",
   "short_name": "Stock Check",
   "start_url": "/stock-bakery/",
   "scope": "/stock-bakery/",
